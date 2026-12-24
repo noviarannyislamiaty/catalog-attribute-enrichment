@@ -1,0 +1,11 @@
+numpy
+scipy
+pandas
+scikit-learn
+matplotlib
+openpyxl
+jsonschema
+fastapi
+httpx
+pytest
+# optional: uvicorn (serve), anthropic (real LLM extractor backend)

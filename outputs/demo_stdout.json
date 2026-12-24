@@ -1,0 +1,47 @@
+{
+  "n_total": 2000,
+  "n_train": 1400,
+  "n_test": 600,
+  "taxonomy": {
+    "leaf_accuracy": 0.9917,
+    "leaf_macro_f1": 0.9913,
+    "l1_macro_f1": 0.994,
+    "l2_macro_f1": 0.9932,
+    "invalid_paths_ours": 0,
+    "invalid_paths_flat": 6,
+    "flat_leaf_macro_f1": 0.9931
+  },
+  "extraction_micro": {
+    "precision": 1.0,
+    "recall": 0.995,
+    "f1": 0.9975
+  },
+  "extraction_micro_llm_offline": {
+    "precision": 1.0,
+    "recall": 0.995,
+    "f1": 0.9975
+  },
+  "llm_offline_stats": {
+    "calls": 600,
+    "accepted": 600,
+    "rejected": 0
+  },
+  "conflicts": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "true_conflicts": 56
+  },
+  "missing": {
+    "precision": 0.9051,
+    "recall": 0.992,
+    "f1": 0.9466,
+    "true_missing": 125
+  },
+  "completeness_before": 49.4,
+  "completeness_after": 90.3,
+  "fully_complete_before_pct": 25.8,
+  "fully_complete_after_pct": 80.8,
+  "needs_review_pct": 28.3,
+  "max_title_len": 68
+}

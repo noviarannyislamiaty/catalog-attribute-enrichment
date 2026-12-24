@@ -1,0 +1,10 @@
+attribute,support,precision,recall,f1
+color,434,1.0,0.9931,0.9965
+size,131,1.0,0.9924,0.9962
+material,188,1.0,0.9947,0.9973
+capacity_gb,86,1.0,1.0,1.0
+volume_ml,97,1.0,1.0,1.0
+wattage_w,155,1.0,1.0,1.0
+pack_count,90,1.0,1.0,1.0
+dimensions_cm,177,1.0,1.0,1.0
+weight_kg,45,1.0,0.9556,0.9773

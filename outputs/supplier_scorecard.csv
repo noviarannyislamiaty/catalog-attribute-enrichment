@@ -1,0 +1,6 @@
+supplier,skus,completeness_before,completeness_after,conflict_rate_pct,needs_review_pct
+Marigold Supply,129,25.4,71.3,3.9,59.7
+Copperfield Direct,117,37.7,95.4,7.7,17.1
+Bayline Imports,108,52.9,94.6,10.2,22.2
+Larkspur Trading,125,60.0,95.2,18.4,28.8
+Northgate Wholesale,121,72.0,96.8,4.1,10.7
